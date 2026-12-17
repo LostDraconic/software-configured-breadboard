@@ -1,0 +1,7 @@
+* Series RLC | capacitor step response
+V1 Vin 0 PULSE(0 4 0 1u 1u 50m 100m)
+R1 Vin Nmid 100
+L1 Nmid Vout 10m
+C1 Vout 0 1u
+.tran 2m
+.end

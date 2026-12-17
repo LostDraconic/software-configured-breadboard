@@ -1,0 +1,6 @@
+* RC high-pass | step response
+V1 Vin 0 PULSE(0 4 0 1u 1u 50m 100m)
+C1 Vin Vout 1u
+R1 Vout 0 1k
+.tran 5m
+.end

@@ -1,0 +1,4 @@
+* continuation_line
+R1 A B 1k
++ extra
+.end

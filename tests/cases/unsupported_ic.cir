@@ -1,0 +1,5 @@
+* unsupported_ic
+V1 A 0 DC 4
+XU1 A B 0 OPAMP
+R1 B 0 1k
+.end

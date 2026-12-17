@@ -1,0 +1,4 @@
+* disconnected_node
+R1 A B 1k
+R2 C 0 1k
+.end

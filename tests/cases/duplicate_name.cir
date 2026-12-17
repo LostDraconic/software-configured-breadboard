@@ -1,0 +1,4 @@
+* duplicate_name
+R1 A B 1k
+r1 B 0 2k
+.end

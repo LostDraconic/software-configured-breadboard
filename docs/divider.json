@@ -1,0 +1,69 @@
+{
+  "components": [
+    {
+      "name": "V1",
+      "type": "voltage_source",
+      "node1": "Vin",
+      "node2": "0",
+      "value_or_model": "SINE(2 2 1k)"
+    },
+    {
+      "name": "R1",
+      "type": "resistor",
+      "node1": "Vin",
+      "node2": "Vout",
+      "value_or_model": "1k"
+    },
+    {
+      "name": "R2",
+      "type": "resistor",
+      "node1": "Vout",
+      "node2": "0",
+      "value_or_model": "1k"
+    }
+  ],
+  "nodes": [
+    "Vin",
+    "0",
+    "Vout"
+  ],
+  "connections_by_node": {
+    "Vin": [
+      {
+        "component": "V1",
+        "terminal": 1
+      },
+      {
+        "component": "R1",
+        "terminal": 1
+      }
+    ],
+    "0": [
+      {
+        "component": "V1",
+        "terminal": 2
+      },
+      {
+        "component": "R2",
+        "terminal": 2
+      }
+    ],
+    "Vout": [
+      {
+        "component": "R1",
+        "terminal": 2
+      },
+      {
+        "component": "R2",
+        "terminal": 1
+      }
+    ]
+  },
+  "proposed_jp_mapping": {
+    "Vin": "JP1",
+    "0": "JP2",
+    "Vout": "JP3"
+  },
+  "warnings": [],
+  "important_note": "JP labels are unvalidated placeholders, NOT switch commands. Real SCB routing must check board columns, jumper reachability, cross-board links, and ground/power rails."
+}

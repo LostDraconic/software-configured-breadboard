@@ -1,0 +1,4 @@
+* shared_node
+R1 A B 1k
+R2 B 0 1k
+.end

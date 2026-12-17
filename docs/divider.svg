@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290">
+<rect width="960" height="290" rx="15" fill="#0e2032"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#e9f2fc" font-size="18">
+<g fill="#93b2cc" font-size="15" letter-spacing="2">
+<text x="36" y="38">01 / VOLTAGE DIVIDER</text><text x="470" y="38">02 / TERMINALS BY NODE</text></g>
+<path d="M421 28V262 M470 117H917 M470 190H917" stroke="#36516a"/>
+<g fill="none" stroke="#c4d9ea" stroke-width="3" stroke-linejoin="round">
+<path d="M111 124V68H267V81l-10 5 20 10-20 10 20 10-10 5V148M267 148V167l-10 5 20 10-20 10 20 10-10 5V232H111V176M188 232v12m-16 0h32m-26 7h20m-15 7h10"/>
+<circle cx="111" cy="150" r="26"/><path d="M93 150q9-22 18 0t18 0M267 148h39"/>
+</g>
+<text x="47" y="157">V1</text><text x="292" y="105">R1  1 kΩ</text><text x="292" y="194">R2  1 kΩ</text>
+<g fill="#72ceff"><circle cx="111" cy="68" r="6"/><text x="57" y="74">Vin</text><text x="470" y="87">Vin</text></g>
+<g fill="#54e5bc" font-weight="bold"><circle cx="267" cy="148" r="6"/><text x="316" y="154">Vout</text><text x="470" y="160">Vout</text></g>
+<g fill="#ffcc83"><circle cx="188" cy="232" r="6"/><text x="281" y="238">0</text><text x="470" y="233">0 (GND)</text></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="17">
+<text x="590" y="87">V1 terminal 1 · R1 terminal 1</text>
+<text x="590" y="160">R1 terminal 2 · R2 terminal 1</text>
+<text x="590" y="233">V1 terminal 2 · R2 terminal 2</text>
+</g></g></svg>

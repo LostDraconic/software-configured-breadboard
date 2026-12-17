@@ -1,0 +1,6 @@
+* Voltage divider | original sine example
+V1 Vin 0 SINE(2 2 1k)
+R1 Vin Vout 1k
+R2 Vout 0 1k
+.tran 5m
+.end

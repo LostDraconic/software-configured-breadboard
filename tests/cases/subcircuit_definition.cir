@@ -1,0 +1,6 @@
+* subcircuit_definition
+.SUBCKT test A B
+R1 A B 1k
+.ENDS
+V1 A 0 DC 4
+.end
