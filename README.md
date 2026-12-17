@@ -8,6 +8,17 @@ An LTspice netlist tells you which pins share a connection. Where should those p
 
 [View the input](examples/01_voltage_divider.cir) · [Inspect the JSON](docs/divider.json) · [Read the parser](scb_parser.py) · [Review the checks](tests/test_parser.py)
 
+## From LTspice to the bench
+
+In the MercerX lab workflow, the resistors go into a physical breadboard. Software controls switches that connect their pins through shared jumper rails. My parser handles the first question in that process — which terminals belong together?
+
+| LTspice simulation | SCB crosspoint interface |
+| --- | --- |
+| [![LTspice schematic and simulated sine waves](docs/images/ltspice.png)](docs/images/ltspice.png) | [![SCB column selectors, breadboard and jumper list before routing](docs/images/crosspoint.png)](docs/images/crosspoint.png) |
+| Two equal resistors halve the 0–4 V input. | The board needs a reachable rail for each group of pins. |
+
+**[Walk through the experiment →](docs/walkthrough.md)** See the original screenshots, generated JSON and ALICE oscilloscope setup.
+
 ## Try it
 
 Run from the repository root with Python 3.10 or newer. The demo uses only the standard library and runs offline.
@@ -17,6 +28,8 @@ python scb_parser.py
 python scb_parser.py examples/06_rlc_lowpass.cir
 python -m unittest discover -s tests -v
 ```
+
+![Actual Python output showing Vout connecting R1 terminal 2 and R2 terminal 1](docs/images/parser.svg)
 
 The first command runs the divider above. Each run writes a `*_parsed.json` file beside the input. In the [loaded divider](examples/02_loaded_divider.cir), a 2 kΩ resistor adds a third terminal to the same output node. The parser now reports this connection.
 
